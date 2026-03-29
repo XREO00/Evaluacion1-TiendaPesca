@@ -1,0 +1,265 @@
+html, body, h1, h2, h3, ul, a, p {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Calibri, Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #081c15, #1b4332, #2d6a4f);
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 50px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+header p {
+    font-size: 20px;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+nav {
+    background-color: #ffffff;
+    padding: 15px 100px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    text-align: left;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1b4332;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #1b4332;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(27, 67, 50, 0.3);
+}
+
+main {
+    padding: 50px 100px;
+}
+
+.bienvenida {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.bienvenida h2 {
+    color: #1b4332;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.bienvenida p {
+    font-size: 20px;
+    color: #555555;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.destacados {
+    text-align: center;
+}
+
+.destacados h2 {
+    color: #2d6a4f;
+    font-size: 32px;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.producto {
+    display: inline-block;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 0 15px 30px 15px;
+    width: 26%;
+    vertical-align: top;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+}
+
+.producto img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.producto h3 {
+    color: #1b4332;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.producto p {
+    font-size: 16px;
+    color: #666666;
+    text-align: justify;
+}
+
+footer {
+    background-color: #081c15;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+footer strong {
+    font-size: 22px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 16px;
+    opacity: 0.7;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.controles {
+    width: 100%;
+    height: 50px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #dcdde1;
+    padding-left: 15px;
+    box-sizing: border-box;
+    background-color: #f8f9fa;
+    transition: border-color 0.3s ease;
+}
+
+.controles:focus {
+    outline: none;
+    border-color: #1b4332;
+    background-color: #ffffff;
+}
+
+textarea.controles {
+    height: 120px;
+    padding-top: 15px;
+    resize: none;
+}
+
+.campo-radio {
+    font-size: 18px;
+    border-radius: 10px;
+    border: 1px solid #dcdde1;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #f8f9fa;
+}
+
+.campo-radio legend {
+    font-weight: bold;
+    color: #1b4332;
+    padding: 0 10px;
+}
+
+.campo-radio label {
+    margin-left: 10px;
+    color: #555555;
+}
+
+.boton {
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #1b4332;
+    color: #ffffff;
+    width: 45%;
+    height: 50px;
+    margin: 10px 2%;
+    border-radius: 25px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #2d6a4f;
+    transform: scale(1.05);
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        padding: 40px 20px;
+    }
+    
+    header h1 { font-size: 34px; }
+    header p { font-size: 16px; }
+
+    nav { padding: 15px 0; }
+    
+    nav ul { text-align: center; padding-left: 0; }
+    
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+    
+    main { padding: 30px 20px; }
+    
+    .producto {
+        width: 90%;
+        margin: 0 auto 30px auto;
+        display: block;
+    }
+
+    form { padding: 25px; }
+    
+    .boton {
+        width: 100%;
+        margin: 10px 0;
+    }
+}

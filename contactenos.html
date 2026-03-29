@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda de Pesca - Contáctenos</title>
+    <link rel="stylesheet" href="css/estilos.css" type="text/css">
+</head>
+<body>
+    
+    <header>
+        <h1>El Gran Pez</h1>
+        <p>Equipamiento profesional para verdaderos pescadores</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="consejos.html">Consejos de Pesca</a></li>
+            <li><a href="contactenos.html">Contáctenos</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <article class="bienvenida">
+            <h2>Contáctenos</h2>
+            <p>¿Tienes dudas sobre qué equipo llevar a tu próxima pesca? Déjanos tus datos.</p>
+            
+            <form action="" method="post">
+                <input type="text" id="txtNom" class="controles" placeholder="Digite su nombre" maxlength="50" required>
+                <br>
+                
+                <input type="number" id="txtEdad" class="controles" placeholder="Digite su edad" min="1" max="150" required>
+                <br>
+                
+                <fieldset class="campo-radio">
+                    <legend>Nivel de Experiencia</legend>
+                    
+                    <input type="radio" id="op1" name="experiencia" value="1" checked>
+                    <label for="op1">Principiante</label>
+                    <br>
+                    
+                    <input type="radio" id="op2" name="experiencia" value="2">
+                    <label for="op2">Intermedio</label>
+                    <br>
+                    
+                    <input type="radio" id="op3" name="experiencia" value="3">
+                    <label for="op3">Experto</label>
+                </fieldset>
+                
+                <select id="cboMotivo" class="controles" required>
+                    <option value="" selected disabled>Seleccione motivo de contacto</option>
+                    <option value="1">Consulta sobre Cañas</option>
+                    <option value="2">Consulta sobre Carretes</option>
+                    <option value="3">Cotización al por mayor</option>
+                    <option value="4">Otro</option>
+                </select>
+                <br>
+                
+                <textarea id="txtCom" class="controles" placeholder="Digite su comentario" required></textarea>
+                <br>
+                
+                <center>
+                    <input type="submit" value="Enviar" class="boton">
+                    <input type="reset" value="Restablecer" class="boton">
+                </center>
+                
+            </form>
+        </article>
+    </main>
+    
+    <footer>
+        <strong>&copy; 2026 Tienda El Gran Pez</strong>
+        <p>Visítanos en nuestra sucursal o contáctanos para asesoría experta.</p>
+    </footer>
+
+</body>
+</html>
